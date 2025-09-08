@@ -34,8 +34,8 @@ I'm a passionate **UI/UX designer** who loves creating digital experiences that 
 
 *Let’s design the future, one pixel & line of code at a time.* 
 
-- 👨‍💻 Check my work: [Portfolio](https://praveenvishwa000.github.io/portfolio/)
-- 📄 Explore my journey: [Resume](https://praveenvishwa000.github.io/resume/)
+- 👨‍💻 Check my work: [Portfolio](https://praveenvishwa000.github.io/Portfolio/)
+- 📄 Explore my journey: [Resume](https://praveenvishwa000.github.io/Portfolio/)
 
 ---
 
